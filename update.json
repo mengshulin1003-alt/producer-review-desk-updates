@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "format": "producer-app-patch-v1",
+  "version": "1.8.19-general.16",
+  "notes": "程序功能更新与稳定性改进。",
+  "patch": {
+    "url": "https://raw.githubusercontent.com/mengshulin1003-alt/producer-review-desk-updates/main/producer-review-desk-1.8.19-general.16.zip",
+    "sha256": "f2f1bd1d50519f72baf88b042205f667eedf032b7d5feca5b361b131c52fe272",
+    "size": 962140
+  }
+}
+
