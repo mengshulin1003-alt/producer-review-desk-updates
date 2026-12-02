@@ -1,52 +1,53 @@
 {
-  "notes": "提升原声识别、错词对齐、待复听暂停和识曲配置保存。",
+  "format": "producer-app-patch-v1",
+  "schema": 1,
   "patch": {
-    "size": 965598,
-    "sha256": "5948369fccf67688df3d8311831360bba160032a3dae1cb64550e4e3afef6099",
     "parts": [
       {
-        "size": 122880,
-        "url": "https://raw.githubusercontent.com/mengshulin1003-alt/producer-review-desk-updates/main/producer-review-desk-1.8.19-general.18.zip.part001",
-        "sha256": "b1166b993bcd806795faf6e55818b6e4387733c1bb775fbad8be9adb6a632223"
+        "url": "https://raw.githubusercontent.com/mengshulin1003-alt/producer-review-desk-updates/main/producer-review-desk-1.8.19-general.19.zip.part001",
+        "sha256": "19a512f7b44b485f8d501aab627c514bfebfe45ac3a4cdf8e29fac3a93b64a35",
+        "size": 122880
       },
       {
-        "size": 122880,
-        "url": "https://raw.githubusercontent.com/mengshulin1003-alt/producer-review-desk-updates/main/producer-review-desk-1.8.19-general.18.zip.part002",
-        "sha256": "429075ee5bde01577b37508e9fd2a13322027ce3288b2a9d9c25aabb838fc121"
+        "url": "https://raw.githubusercontent.com/mengshulin1003-alt/producer-review-desk-updates/main/producer-review-desk-1.8.19-general.19.zip.part002",
+        "sha256": "429075ee5bde01577b37508e9fd2a13322027ce3288b2a9d9c25aabb838fc121",
+        "size": 122880
       },
       {
-        "size": 122880,
-        "url": "https://raw.githubusercontent.com/mengshulin1003-alt/producer-review-desk-updates/main/producer-review-desk-1.8.19-general.18.zip.part003",
-        "sha256": "e65066108ed7070489b6e11a657f51d6ddf18625d2f5330d7a27f06c57df81db"
+        "url": "https://raw.githubusercontent.com/mengshulin1003-alt/producer-review-desk-updates/main/producer-review-desk-1.8.19-general.19.zip.part003",
+        "sha256": "e65066108ed7070489b6e11a657f51d6ddf18625d2f5330d7a27f06c57df81db",
+        "size": 122880
       },
       {
-        "size": 122880,
-        "url": "https://raw.githubusercontent.com/mengshulin1003-alt/producer-review-desk-updates/main/producer-review-desk-1.8.19-general.18.zip.part004",
-        "sha256": "3bdd6b5f159ca27335429a96db090e7aa4df4cef02f671b25bd0c9b356fd4fc6"
+        "url": "https://raw.githubusercontent.com/mengshulin1003-alt/producer-review-desk-updates/main/producer-review-desk-1.8.19-general.19.zip.part004",
+        "sha256": "3bdd6b5f159ca27335429a96db090e7aa4df4cef02f671b25bd0c9b356fd4fc6",
+        "size": 122880
       },
       {
-        "size": 122880,
-        "url": "https://raw.githubusercontent.com/mengshulin1003-alt/producer-review-desk-updates/main/producer-review-desk-1.8.19-general.18.zip.part005",
-        "sha256": "a10059941bf5e63b92ac2d1d1d1a3ddda026c865715397119de637e74480ca06"
+        "url": "https://raw.githubusercontent.com/mengshulin1003-alt/producer-review-desk-updates/main/producer-review-desk-1.8.19-general.19.zip.part005",
+        "sha256": "a10059941bf5e63b92ac2d1d1d1a3ddda026c865715397119de637e74480ca06",
+        "size": 122880
       },
       {
-        "size": 122880,
-        "url": "https://raw.githubusercontent.com/mengshulin1003-alt/producer-review-desk-updates/main/producer-review-desk-1.8.19-general.18.zip.part006",
-        "sha256": "99ce38c13017b7b26cf5c3806918ef787e9519b30ad895261fcda3afc202fbd0"
+        "url": "https://raw.githubusercontent.com/mengshulin1003-alt/producer-review-desk-updates/main/producer-review-desk-1.8.19-general.19.zip.part006",
+        "sha256": "5423904b51dc0e0fe0ad16d6020fd4c7e16589f413695ce900c895afc29a361d",
+        "size": 122880
       },
       {
-        "size": 122880,
-        "url": "https://raw.githubusercontent.com/mengshulin1003-alt/producer-review-desk-updates/main/producer-review-desk-1.8.19-general.18.zip.part007",
-        "sha256": "9173bbc0172d287339c24d2bda23b65c64128b31e6640808b797abb9c342a81d"
+        "url": "https://raw.githubusercontent.com/mengshulin1003-alt/producer-review-desk-updates/main/producer-review-desk-1.8.19-general.19.zip.part007",
+        "sha256": "069bb7704ff126ad4446ee012c75afd17a02cd40bf236626cbe316ed867bc34f",
+        "size": 122880
       },
       {
-        "size": 105438,
-        "url": "https://raw.githubusercontent.com/mengshulin1003-alt/producer-review-desk-updates/main/producer-review-desk-1.8.19-general.18.zip.part008",
-        "sha256": "b5467e98b57dc7b74ee9c7c02cb3d5161be48992aea52ed8c460460e01a334d1"
+        "url": "https://raw.githubusercontent.com/mengshulin1003-alt/producer-review-desk-updates/main/producer-review-desk-1.8.19-general.19.zip.part008",
+        "sha256": "88240ce4e684e30d53137acbef70f69ab8ed435f67081e056037be77e57b85d9",
+        "size": 106839
       }
-    ]
+    ],
+    "sha256": "5a81ce5dd4f2202529089b8440a4272339e8003546e5c3038099dedc4540b26d",
+    "size": 966999
   },
-  "schema": 1,
-  "format": "producer-app-patch-v1",
-  "version": "1.8.19-general.18"
+  "notes": "修复中英同行剧本解析和原声分段时间精度导致的误判。",
+  "version": "1.8.19-general.19"
 }
+
