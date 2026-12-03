@@ -1,52 +1,52 @@
 {
+  "notes": "修正紧凑场景标注误判为对白。",
   "schema": 1,
-  "notes": "移除从链接导入视频入口。",
-  "version": "1.8.19-general.23",
-  "format": "producer-app-patch-v1",
+  "version": "1.8.19-general.24",
   "patch": {
-    "size": 979167,
+    "sha256": "2b6652d2ffc1947dc128d511db83f3e0398154f6d291f91899f5518c37c2fce7",
     "parts": [
       {
-        "size": 122880,
-        "url": "https://raw.githubusercontent.com/mengshulin1003-alt/producer-review-desk-updates/main/producer-review-desk-1.8.19-general.23.zip.part001",
-        "sha256": "4a70547c787ca84dc7b5c458803163b8cbf02d1339b9b0c5817e6e1cfc5e8bdf"
+        "sha256": "a324d8791acd1d4b9bf35815f77cff36c69ba54c24d4bbbe400eae2552fdcf3d",
+        "url": "https://raw.githubusercontent.com/mengshulin1003-alt/producer-review-desk-updates/main/producer-review-desk-1.8.19-general.24.zip.part001",
+        "size": 122880
       },
       {
-        "size": 122880,
-        "url": "https://raw.githubusercontent.com/mengshulin1003-alt/producer-review-desk-updates/main/producer-review-desk-1.8.19-general.23.zip.part002",
-        "sha256": "b20d16b627460aea778ce3678ba69556107f9df25676eb2e3640965c4d598544"
+        "sha256": "b20d16b627460aea778ce3678ba69556107f9df25676eb2e3640965c4d598544",
+        "url": "https://raw.githubusercontent.com/mengshulin1003-alt/producer-review-desk-updates/main/producer-review-desk-1.8.19-general.24.zip.part002",
+        "size": 122880
       },
       {
-        "size": 122880,
-        "url": "https://raw.githubusercontent.com/mengshulin1003-alt/producer-review-desk-updates/main/producer-review-desk-1.8.19-general.23.zip.part003",
-        "sha256": "10f1b3baa54910022a45a9133b37f64f041760511d6904eeeccfed3ee5352861"
+        "sha256": "10f1b3baa54910022a45a9133b37f64f041760511d6904eeeccfed3ee5352861",
+        "url": "https://raw.githubusercontent.com/mengshulin1003-alt/producer-review-desk-updates/main/producer-review-desk-1.8.19-general.24.zip.part003",
+        "size": 122880
       },
       {
-        "size": 122880,
-        "url": "https://raw.githubusercontent.com/mengshulin1003-alt/producer-review-desk-updates/main/producer-review-desk-1.8.19-general.23.zip.part004",
-        "sha256": "c716bfa0029b3d146c4ce702fc1de19148dfc977d40f3bcb5759ff0a3be86bb3"
+        "sha256": "c716bfa0029b3d146c4ce702fc1de19148dfc977d40f3bcb5759ff0a3be86bb3",
+        "url": "https://raw.githubusercontent.com/mengshulin1003-alt/producer-review-desk-updates/main/producer-review-desk-1.8.19-general.24.zip.part004",
+        "size": 122880
       },
       {
-        "size": 122880,
-        "url": "https://raw.githubusercontent.com/mengshulin1003-alt/producer-review-desk-updates/main/producer-review-desk-1.8.19-general.23.zip.part005",
-        "sha256": "33cd60e581db4d782b9ea992af6801ac6e74ef923f69a778d69d4977270757c3"
+        "sha256": "33cd60e581db4d782b9ea992af6801ac6e74ef923f69a778d69d4977270757c3",
+        "url": "https://raw.githubusercontent.com/mengshulin1003-alt/producer-review-desk-updates/main/producer-review-desk-1.8.19-general.24.zip.part005",
+        "size": 122880
       },
       {
-        "size": 122880,
-        "url": "https://raw.githubusercontent.com/mengshulin1003-alt/producer-review-desk-updates/main/producer-review-desk-1.8.19-general.23.zip.part006",
-        "sha256": "7355bbf6b652ac0d72abcad2d0243dcdc68b9a763268b5e5730a00f4be4576a3"
+        "sha256": "751f49a8b37555aa7161f1cced6f21fa24e21870665c330598c00698ae9d8105",
+        "url": "https://raw.githubusercontent.com/mengshulin1003-alt/producer-review-desk-updates/main/producer-review-desk-1.8.19-general.24.zip.part006",
+        "size": 122880
       },
       {
-        "size": 122880,
-        "url": "https://raw.githubusercontent.com/mengshulin1003-alt/producer-review-desk-updates/main/producer-review-desk-1.8.19-general.23.zip.part007",
-        "sha256": "4a60b39bc2555e8bfeacfa30d292ad0523b0a4c04dc16d943f5f62d1b8c329b7"
+        "sha256": "86e995c5ccee3c26925d48558d2423b0c1e99238128bb2c2ead63e31ba065bc7",
+        "url": "https://raw.githubusercontent.com/mengshulin1003-alt/producer-review-desk-updates/main/producer-review-desk-1.8.19-general.24.zip.part007",
+        "size": 122880
       },
       {
-        "size": 119007,
-        "url": "https://raw.githubusercontent.com/mengshulin1003-alt/producer-review-desk-updates/main/producer-review-desk-1.8.19-general.23.zip.part008",
-        "sha256": "ead5226c9a30e13bfedb5a1139ab2cd67f9174e6dac276dab32b02f721530549"
+        "sha256": "b19a0c03a97026155288293acb505592119ad65854baf6b802e60adaaee4c9e6",
+        "url": "https://raw.githubusercontent.com/mengshulin1003-alt/producer-review-desk-updates/main/producer-review-desk-1.8.19-general.24.zip.part008",
+        "size": 119288
       }
     ],
-    "sha256": "3c82c4cf433d3c2412dde27c5bec7445c58bd26a639553a2c6e1e0acfeeec2fc"
-  }
+    "size": 979448
+  },
+  "format": "producer-app-patch-v1"
 }
